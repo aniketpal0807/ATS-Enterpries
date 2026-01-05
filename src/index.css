@@ -1,0 +1,125 @@
+@import url("[https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap](https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap)");
+@import "tailwindcss";
+/* Apply font to the entire body */
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Custom styles for the product cards (not possible with only Tailwind) */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Base styles for the scroll-to-top button */
+#scrollTopBtn {
+  /* Initially hidden */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Visible state for the button */
+#scrollTopBtn.show {
+  opacity: 1;
+  display: block; /* Make sure it's visible when opacity is 1 */
+}
+
+.checkmark {
+  color: #ef4444; /* Tailwind's red-500 */
+}
+
+.header-link:hover {
+  color: rgb(67, 166, 227);
+}
+
+.logo {
+  height: 75px;
+  width: 100px;
+}
+
+.ats-img {
+  margin: 0 auto;
+  width: 150px;
+  height: 100px;
+}
+
+.video-section {
+  position: relative; /* Container for the video */
+  width: 100%;
+  min-height: 450px; /* Or any height you want */
+  overflow: hidden; /* Ensures video stays within the section boundaries */
+}
+
+.video-section video {
+  position: absolute; /* Positions the video relative to its container */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures video fills the container */
+  z-index: -1; /* Puts the video in the background */
+}
+
+/* Optional: Styling for content over the video */
+.video-section{
+  position: relative;
+  z-index: 1; /* Puts the content on top of the video */
+  color: whitesmoke;
+  text-align: center;
+  padding: 50px 0;
+  
+}
+
+.content{
+   position: relative;
+  z-index: 1; /* Puts the content on top of the video */
+  color: whitesmoke;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.black-surface {
+  min-height: 450px;
+}
+
+.benefit {
+  width: 80%;
+}
+
+.bg-black-pattern {
+  background-color: #000;
+}
+.icon-circle {
+  width: 80px;
+  height: 80px;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  width: 25px;
+  display: none;
+}
+
+.sidebar {
+  transition: transform 0.3s ease-in-out;
+}
+
+.aaa{
+  color: black;
+}
+@media (max-width: 768px) {
+  .menu {
+    display: flex;
+  }
+
+.sidebar{
+  display: none;
+}
+}
